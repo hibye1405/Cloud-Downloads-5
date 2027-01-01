@@ -1,0 +1,19 @@
+{
+  "destination": "release",
+  "tag": "co-releases-v1-5290",
+  "folder": "Movies__video_20270101231115_9da5cc",
+  "base_name": "Movies__video_20270101231115_9da5cc.mp4",
+  "is_split": false,
+  "part_count": 1,
+  "release_url": "https://github.com/hibye1405/Cloud-Downloads-5/releases/tag/co-releases-v1-5290",
+  "files": [
+    {
+      "name": "Movies__video_20270101231115_9da5cc.mp4",
+      "url": "https://github.com/hibye1405/Cloud-Downloads-5/releases/download/co-releases-v1-5290/Movies__video_20270101231115_9da5cc.mp4",
+      "api_url": "https://api.github.com/repos/hibye1405/Cloud-Downloads-5/releases/assets/986403529",
+      "id": 986403529,
+      "size": 108626751,
+      "download_count": 0
+    }
+  ]
+}
